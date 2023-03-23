@@ -1,0 +1,1 @@
+This project is under [616SB License](https://github.com/Arcaea-Infinity/ArcaeaUnlimitedAPI.Lib/blob/main/LICENSE).
